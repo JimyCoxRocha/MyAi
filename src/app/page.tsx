@@ -7,7 +7,7 @@ const modelos = [
     descripcion:
       "Te acompaña con objetivos claros, seguimiento y accountability. Ideal para metas deportivas, profesionales o personales.",
     icono: "🎯",
-    color: "from-amber-500 to-orange-600",
+    gradient: "linear-gradient(to bottom right, #f59e0b, #ea580c)",
   },
   {
     id: "mentor",
@@ -15,7 +15,7 @@ const modelos = [
     descripcion:
       "Comparte experiencia y guía con perspectiva. Perfecto para decisiones importantes y crecimiento a largo plazo.",
     icono: "📚",
-    color: "from-emerald-500 to-teal-600",
+    gradient: "linear-gradient(to bottom right, #10b981, #0d9488)",
   },
   {
     id: "training",
@@ -23,7 +23,7 @@ const modelos = [
     descripcion:
       "Enfocado en hábitos, rutinas y mejora constante. Tu compañero para entrenar disciplina y consistencia.",
     icono: "💪",
-    color: "from-violet-500 to-purple-600",
+    gradient: "linear-gradient(to bottom right, #8b5cf6, #9333ea)",
   },
   {
     id: "amigo",
@@ -31,7 +31,7 @@ const modelos = [
     descripcion:
       "Conversación natural, apoyo emocional y compañía. Alguien con quien hablar sin juicios.",
     icono: "🤝",
-    color: "from-rose-500 to-pink-600",
+    gradient: "linear-gradient(to bottom right, #f43f5e, #db2777)",
   },
 ];
 
