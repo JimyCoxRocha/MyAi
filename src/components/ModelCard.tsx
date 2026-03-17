@@ -3,7 +3,7 @@ interface Modelo {
   nombre: string;
   descripcion: string;
   icono: string;
-  color: string;
+  gradient: string;
 }
 
 export function ModelCard({ modelo }: { modelo: Modelo }) {
@@ -12,7 +12,8 @@ export function ModelCard({ modelo }: { modelo: Modelo }) {
       className="group flex flex-col overflow-hidden rounded-2xl border border-stone-200/80 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
     >
       <div
-        className={`flex h-24 items-center justify-center bg-gradient-to-br ${modelo.color}`}
+        className="flex h-24 items-center justify-center"
+        style={{ background: modelo.gradient }}
       >
         <span className="text-5xl">{modelo.icono}</span>
       </div>
